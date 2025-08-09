@@ -163,22 +163,7 @@ Backend (Port 3000)
 - **Natural Language**: Conversational, non-robotic responses
 - **Concise Output**: 2-3 sentence responses to avoid rambling
 
-## 🔧 Configuration & Environment
-
-### Environment Variables
-```bash
-# Database
-FIREBASE_PROJECT_ID=your-project-id
-PORTFOLIO_OWNER_ID=your-firebase-user-id
-
-# Vector Database  
-CHROMA_API_KEY=your-chroma-api-key
-CHROMA_TENANT=your-chroma-tenant-id
-CHROMA_DATABASE=your-database-name
-
-# AI Services
-OPENAI_API_KEY=your-openai-api-key
-```
+## 🔧 Configuration
 
 ### Key Features Enabled
 - ✅ Dual AI personalities (Personal + Portfolio)
